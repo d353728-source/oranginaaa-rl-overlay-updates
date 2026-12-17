@@ -1,8 +1,8 @@
 {
-  "version": "1.5.17",
   "file": "OranginaaaOverlay-update.asar",
-  "url": "https://raw.githubusercontent.com/d353728-source/oranginaaa-rl-overlay-updates/main/releases/v1.5.17/OranginaaaOverlay-update.asar",
-  "size": 1785339,
-  "sha256": "ac09c59927e807735cb0fc9ffae97ded2e190b44908a04718c365b1c27db3112",
-  "publishedAt": "2026-12-17T00:03:06.953Z"
+  "publishedAt": "2026-12-17T00:15:05.090Z",
+  "sha256": "adc1d97ce506d8a54d6fdd10ea0f61a8fef9c81893ef76bceced5449fd41ed98",
+  "size": 1800688,
+  "url": "https://raw.githubusercontent.com/d353728-source/oranginaaa-rl-overlay-updates/main/releases/v1.5.18/OranginaaaOverlay-update.asar",
+  "version": "1.5.18"
 }
